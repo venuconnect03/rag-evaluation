@@ -1,0 +1,32 @@
+ACME COMPANY — IT AND HR FAQ
+This fictional FAQ is supplementary practice data for the RAG evaluation project.
+
+Q: How do I report a phishing email?
+A: Report suspected phishing to the IT security team promptly. Do not click suspicious links or share your password.
+
+Q: Can I use my personal cloud drive for company files?
+A: No. Confidential company files and personal data must not be copied to personal cloud storage or shared through unapproved services.
+
+Q: Who approves annual leave?
+A: Submit the request through the HR portal. Approval depends on team coverage and business requirements; coordinate with your manager.
+
+Q: What is the annual training budget?
+A: Employees may request up to ₹15,000 per calendar year for approved job-related training. Manager approval is required before purchase.
+
+Q: How soon should I submit an expense claim?
+A: Submit business expenses within 30 calendar days of the transaction. Receipts are required for expenses of ₹1,000 or more, and manager approval is needed.
+
+Q: How often are performance reviews held?
+A: Formal performance reviews take place twice per year. HR announces the exact dates.
+
+Q: What should I do if my company laptop is lost?
+A: Report the loss to IT promptly.
+
+Q: How many days can I work remotely?
+A: Eligible employees may work remotely up to two days per week with manager approval. Some roles require on-site attendance.
+
+Q: How much paid sick leave is available?
+A: Full-time employees receive 10 days of paid sick leave per calendar year.
+
+Q: What are normal office hours?
+A: Normal office hours are 9:00 AM to 5:30 PM, Monday through Friday, with a one-hour lunch break.

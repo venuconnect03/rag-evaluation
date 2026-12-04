@@ -1,0 +1,48 @@
+ACME COMPANY — EMPLOYEE POLICY HANDBOOK
+Version: 1.0
+Purpose: This fictional handbook is provided as practice data for a Retrieval-Augmented Generation (RAG) project. ACME Company is fictional.
+
+1. WORKING HOURS
+The standard working week is Monday through Friday. Normal office hours are 9:00 AM to 5:30 PM, with a one-hour lunch break. Employees should coordinate schedule changes with their manager.
+
+2. REMOTE WORK
+Eligible employees may work remotely up to two days per week with manager approval. Some roles require on-site attendance because of operational needs. Employees must protect confidential information when working remotely and use company-approved devices and secure network connections.
+
+3. ANNUAL LEAVE
+Full-time employees receive 20 days of paid annual leave per calendar year. Leave requests should be submitted through the HR portal at least five working days before the planned leave, except in emergencies. Approval depends on team coverage and business requirements. Unused annual leave is handled according to the company's applicable leave rules.
+
+4. SICK LEAVE
+Full-time employees receive 10 days of paid sick leave per calendar year. Employees should notify their manager as soon as reasonably possible when illness prevents them from working. HR may request supporting documentation for extended absences, in accordance with applicable rules.
+
+5. PARENTAL LEAVE
+Eligible employees may apply for parental leave through HR. The duration and pay arrangements depend on the employee's eligibility and applicable law. Employees should contact HR for an individual assessment; this handbook does not specify a universal duration.
+
+6. EXPENSE REIMBURSEMENT
+Business expenses must be submitted through the expense portal within 30 calendar days of the transaction. Receipts are required for expenses of ₹1,000 or more. A manager must approve each claim before Finance processes reimbursement. Personal expenses are not reimbursable.
+
+7. INFORMATION SECURITY
+Employees must use multi-factor authentication (MFA) for company accounts where it is available and required. Passwords must not be shared. Suspected phishing messages, lost devices, or accidental disclosure of company information must be reported to the IT security team promptly. Confidential files should only be shared with authorized people.
+
+8. DATA PRIVACY
+Employees should collect and use personal data only for authorized business purposes. Access should be limited to people who need the information for their work. Personal data must not be copied to personal cloud storage or shared through unapproved services.
+
+9. LEARNING AND DEVELOPMENT
+Employees may request up to ₹15,000 per calendar year for approved job-related training. Requests require manager approval before the course is purchased. Reimbursement is subject to completion evidence and the learning budget being available.
+
+10. PERFORMANCE REVIEWS
+Formal performance reviews take place twice per year. Employees and managers should discuss goals, progress, development needs, and feedback. The exact review dates are announced by HR.
+
+11. TRAVEL
+Business travel must be approved by the manager before booking. Employees should use the company's travel booking process. Travel expense claims must follow the expense reimbursement policy.
+
+12. EQUIPMENT
+Company-issued laptops and other equipment are intended primarily for business use. Employees must take reasonable care of equipment and report loss, theft, or damage to IT promptly. Equipment must be returned when employment ends or when requested by the company.
+
+13. CONFLICTS OF INTEREST
+Employees must disclose potential conflicts of interest to their manager or HR. Examples include outside work that conflicts with company duties, decisions involving a close relative, or a financial interest in a supplier being evaluated.
+
+14. ETHICAL CONDUCT
+Employees are expected to act honestly, treat colleagues respectfully, and follow company policies. Concerns about misconduct may be reported to HR or through the designated reporting channel.
+
+15. POLICY QUESTIONS
+For questions about eligibility, exceptions, or interpretation, employees should contact HR. If this handbook does not contain enough information to answer a question, do not assume a rule; ask HR for clarification.
