@@ -1,0 +1,21 @@
+question,context_precision,context_recall,faithfulness,answer_correctness
+How many days of paid annual leave do full-time employees receive?,0.9999999999,1.0,1.0,1.0
+How many days of paid sick leave do full-time employees receive?,0.99999999995,1.0,1.0,1.0
+How many days per week can eligible employees work remotely?,0.99999999995,1.0,1.0,0.6138165523733831
+What are the normal office hours?,0.99999999995,1.0,1.0,1.0
+How many calendar days do employees have to submit business expenses?,0.99999999995,1.0,1.0,0.9604087002633701
+When is a receipt required for an expense claim?,0.99999999995,1.0,1.0,0.9865829134993034
+What is the annual learning and development budget employees may request?,0.99999999995,1.0,1.0,0.7458124292955791
+How often do formal performance reviews take place?,0.99999999995,1.0,1.0,1.0
+What should an employee do after losing a company-issued laptop?,0.9166666666361111,1.0,1.0,0.9580243560882836
+Can employees copy personal data to personal cloud storage?,0.99999999995,1.0,1.0,0.9617444480743793
+Who should employees contact about parental leave eligibility and duration?,0.99999999995,1.0,1.0,0.6756959833053255
+How much parental leave does every employee receive?,0.9999999999,1.0,1.0,0.4599715977762625
+What authentication method is required for company accounts where available and required?,0.9999999999,1.0,1.0,0.9560085987146103
+How far in advance should annual leave normally be requested?,0.9999999999,1.0,1.0,1.0
+Who must approve business travel before booking?,0.9999999999,1.0,1.0,0.9919988299386633
+How many days of paid annual leave can part-time employees receive?,0.9999999999,0.5,0.6666666666666666,0.17986526064946573
+What is the company's official policy on bringing pets into the office?,0.499999999975,0.5,1.0,0.1932359185808164
+Which health insurance provider does ACME use?,0.4166666666458333,1.0,0.5,0.1494179926706269
+What is the exact date of the next performance review?,0.9166666666361111,1.0,0.75,0.4117453797442182
+What is the maximum number of remote-work days for an employee whose role requires daily on-site attendance?,0.99999999995,0.5,0.3333333333333333,0.18381753051653255

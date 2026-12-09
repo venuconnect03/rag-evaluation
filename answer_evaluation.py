@@ -9,7 +9,8 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
 from ragas.embeddings import LangchainEmbeddingsWrapper
 from langchain_community.vectorstores import FAISS
-from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_ollama import ChatOllama
+from langchain_groq import ChatGroq
 
 from ragas import evaluate
 from ragas.run_config import RunConfig
@@ -20,11 +21,10 @@ from ragas.metrics import faithfulness, answer_correctness
 # 1. Load environment variables
 load_dotenv()
 
-api_key = os.getenv("GEMINI_API_KEY")
+groq_api_key = os.getenv("GROQ_API_KEY")
 
-if not api_key:
-    raise ValueError("GEMINI_API_KEY not found in the .env file.")
-
+if not groq_api_key:
+    raise ValueError("GROQ_API_KEY not found in the .env file.")
 
 # 2. Load documents
 loader = DirectoryLoader(
@@ -100,18 +100,21 @@ references = df["ground_truth"].astype(str).tolist()
 
 print(f"Evaluation questions: {len(questions)}")
 
-
-# 7. Configure Gemini for answer generation
-gemini = ChatGoogleGenerativeAI(
-    model="gemini-3.5-flash-lite",
-    google_api_key=api_key,
+# 7. Configure Groq for answer generation and Ollama for evaluation
+generation_llm = ChatGroq(
+    model="qwen/qwen3.8-27b",
+    groq_api_key=groq_api_key,
     temperature=0,
     max_retries=2,
     timeout=120
 )
 
+evaluation_llm = ChatOllama(
+    model="qwen2.5:7b",
+    temperature=0,
+)
 
-# 8. Retrieve documents and generate answers
+# 8. Retrieve relevant documents and generate answers using Groq
 answers = []
 retrieved_contexts = []
 
@@ -148,9 +151,9 @@ Question:
 Answer:
 """
 
-    response = gemini.invoke(prompt)
+    response = generation_llm.invoke(prompt)
 
-    answer = response.text()
+    answer = response.content
 
     answers.append(answer.strip())
 
@@ -167,14 +170,17 @@ dataset = Dataset.from_dict({
 })
 
 
-# 10. Configure Gemini for RAGAS evaluation
-evaluator_llm = LangchainLLMWrapper(gemini)
+# 10. Configure Ollama LLM and HuggingFace embeddings for RAGAS evaluation
+evaluator_llm = LangchainLLMWrapper(evaluation_llm)
 
 evaluator_embeddings = LangchainEmbeddingsWrapper(embeddings)
 
+faithfulness.timeout = 300
+answer_correctness.timeout = 300
+
 run_config = RunConfig(
     timeout=300,
-    max_workers=2
+    max_workers=4
 )
 
 
@@ -190,7 +196,6 @@ results = evaluate(
     run_config=run_config,
     raise_exceptions=True
 )
-
 
 # 12. Display evaluation results
 results_df = results.to_pandas()
